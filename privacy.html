@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — Drydock</title>
-<meta name="description" content="Drydock's privacy policy: no backend, no account, no analytics. Credentials stay in your device's Keychain and Drydock talks directly to the Portainer or Dockhand server you configure.">
+<meta name="description" content="Drydock's privacy policy: no backend, no account, no analytics. Credentials stay in your Keychain and Drydock talks directly to the Portainer or Dockhand server you configure.">
 <link rel="icon" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
 <style>
@@ -169,23 +169,26 @@
     <div class="doc">
       <div class="eyebrow">Legal</div>
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated August 20, 2026</p>
+      <p class="updated">Last updated December 27, 2026</p>
 
-      <p>Drydock is a native iPhone, iPad, and Mac app for managing Docker environments through Portainer or Dockhand. This policy explains what Drydock does — and, more importantly, what it doesn't do — with your data.</p>
+      <p>Drydock is a native iPhone, iPad, and Mac app for managing Docker environments through Portainer, Dockhand, or Docker directly. Where this policy says "Portainer or Dockhand server", the same goes for a Docker server you connect to directly. This policy explains what Drydock does — and, more importantly, what it doesn't do — with your data.</p>
 
       <div class="callout">
-        <p><strong>The short version:</strong> Drydock has no backend server. It doesn't ask you to create an account. It doesn't collect analytics, and there's no crash-reporting or advertising SDK anywhere in the app. Your server credentials stay in your device's Keychain, and the app talks directly to the Portainer or Dockhand server you point it at — nothing passes through us, because there is no "us" in the middle.</p>
+        <p><strong>The short version:</strong> Drydock has no backend server. It doesn't ask you to create an account. It doesn't collect analytics, and there's no crash-reporting or advertising SDK anywhere in the app. Your server credentials stay in your device's Keychain (or, if you turn on iCloud Sync, in your own iCloud Keychain), and the app talks directly to the Portainer or Dockhand server you point it at — nothing passes through us, because there is no "us" in the middle.</p>
       </div>
 
       <h2>No account, no backend</h2>
-      <p>Drydock doesn't have a server of its own, and it never asks you to sign up or sign in with anything other than the Portainer or Dockhand server you already run. There is no Drydock account, no cloud sync service, and nothing for the app to "phone home" to. If our developer servers went offline tomorrow, nothing would change — because they don't exist.</p>
+      <p>Drydock doesn't have a server of its own, and it never asks you to sign up or sign in with anything other than the Portainer or Dockhand server you already run. There is no Drydock account, no Drydock-operated sync service, and nothing for the app to "phone home" to. If our developer servers went offline tomorrow, nothing would change — because they don't exist.</p>
 
       <h2>What's stored, and where</h2>
-      <p>Everything Drydock stores lives on your device, using Apple's standard on-device storage:</p>
+      <p>Unless you turn on iCloud Sync (below), everything Drydock stores lives only on your device, using Apple's standard on-device storage:</p>
       <ul>
         <li><strong>Server credentials</strong> (API keys, or usernames and passwords) are stored in the iOS/macOS <strong>Keychain</strong> — the same encrypted, system-managed store Apple designs for exactly this purpose. Credentials are never written to a file, a log, or anywhere outside the Keychain.</li>
-        <li><strong>Provider details</strong> — the name and address of each Portainer or Dockhand server you've added — are stored locally on-device using Apple's SwiftData framework. This data is not synced to iCloud or any other cloud service.</li>
+        <li><strong>Provider details</strong> — the name and address of each Portainer or Dockhand server you've added — are stored locally on-device using Apple's SwiftData framework.</li>
+        <li><strong>A diagnostic log</strong> of what the app did, such as the requests it made to your servers and their answers, to help track down problems. It includes server addresses and names of things like containers, but passwords, keys, compose files and environment variables are removed, and container logs are left out. It stays on your device, isn't included in backups, and is deleted after about a week.</li>
       </ul>
+      <p><strong>iCloud Sync is optional and off by default.</strong> If you turn it on, the name, address, settings and credentials of each server you've added are also stored in your <strong>iCloud Keychain</strong>, so your other devices with iCloud Sync turned on can use them. Apple encrypts iCloud Keychain end to end; neither Apple nor the developer of Drydock can read it. Turning iCloud Sync off stops that device from syncing, but leaves the copy already in iCloud Keychain for your other devices. To remove a server from there, delete it in Drydock while iCloud Sync is on. Only a record that the server was deleted, without its name, address or credentials, is kept so your other devices remove it too.</p>
+      <p>When you add a stack, the compose file, variables and any Git username and password you enter are sent to your server, which keeps them to run the stack. Drydock doesn't store them.</p>
       <p>Deleting a provider from Drydock removes its stored credentials from the Keychain and its details from local storage. Deleting the app removes its local database entries; per iOS's standard Keychain behavior, Keychain items can persist until explicitly removed or the device is erased — this is a platform-level default, not something Drydock configures differently.</p>
 
       <h2>Network connections</h2>
@@ -225,7 +228,7 @@
     <div>© 2026 Drydock. Not affiliated with or endorsed by Portainer.io or Dockhand.</div>
     <div class="foot-links">
       <a href="https://github.com/edgarclerigo/drydocker">GitHub</a>
-      <a href="https://github.com/edgarclerigo/drydocker/issues">Support</a>
+      <a href="support.html">Support</a>
       <a href="privacy.html">Privacy Policy</a>
     </div>
   </div>

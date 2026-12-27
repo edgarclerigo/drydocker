@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Drydock</title>
+<meta name="description" content="Help with Drydock: adding a server, connection problems, stacks, and iCloud Sync, plus how to get in touch.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<style>
+  :root {
+    --primary: #2340a6;
+    --primary-dark: #17296f;
+    --ink: #15151c;
+    --ink-soft: #4a4a55;
+    --ink-faint: #8a8a96;
+    --bg: #ffffff;
+    --bg-soft: #f2f2f7;
+    --line: #e5e5ea;
+    --success: #1f9d55;
+    --radius: 16px;
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: var(--font);
+    color: var(--ink);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: var(--primary); }
+
+  .wrap {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  header.site {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.86);
+    backdrop-filter: blur(14px) saturate(180%);
+    -webkit-backdrop-filter: blur(14px) saturate(180%);
+    border-bottom: 1px solid var(--line);
+  }
+  nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; text-decoration: none; color: var(--ink); }
+  .brand img { width: 28px; height: 28px; border-radius: 7px; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .btn-primary { background: var(--primary); color: #fff; }
+  .btn-primary:hover { background: var(--primary-dark); }
+
+  main { padding: 64px 0 96px; }
+  .doc { max-width: 720px; margin: 0 auto; }
+
+  .doc .eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--primary);
+    margin-bottom: 12px;
+  }
+  .doc h1 {
+    font-size: clamp(32px, 5vw, 44px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin: 0 0 12px;
+  }
+  .doc .updated {
+    font-size: 14px;
+    color: var(--ink-faint);
+    margin: 0 0 44px;
+  }
+  .doc p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--ink-soft);
+    margin: 0 0 20px;
+  }
+  .doc h2 {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    margin: 48px 0 16px;
+  }
+  .doc ul {
+    margin: 0 0 20px;
+    padding-left: 22px;
+  }
+  .doc li {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--ink-soft);
+    margin-bottom: 8px;
+  }
+  .doc strong { color: var(--ink); }
+  .doc a { text-decoration: underline; text-underline-offset: 2px; }
+
+  .callout {
+    background: var(--bg-soft);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    margin: 32px 0;
+  }
+  .callout p { margin: 0; color: var(--ink); font-size: 15px; }
+  .callout p + p { margin-top: 10px; }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 40px 0;
+  }
+  footer .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 14px;
+    color: var(--ink-faint);
+  }
+  footer a { text-decoration: none; color: var(--ink-soft); font-weight: 600; }
+  footer a:hover { color: var(--ink); }
+  footer .foot-links { display: flex; gap: 22px; }
+
+  @media (max-width: 760px) {
+    main { padding: 44px 0 72px; }
+    .doc h2 { margin: 40px 0 14px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="index.html">
+        <img src="assets/favicon.png" alt="">
+        Drydock
+      </a>
+      <a class="btn btn-primary" href="index.html">← Back to Drydock</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="doc">
+      <div class="eyebrow">Help</div>
+      <h1>Support</h1>
+      <p class="updated">For Drydock on iPhone, iPad, and Mac</p>
+
+      <div class="callout">
+        <p><strong>Need help, found a bug, or have an idea?</strong> <a href="https://github.com/edgarclerigo/drydocker/issues/new">Open an issue on GitHub</a>. Issues are public, so leave out passwords, keys, and server addresses, and check screenshots for them too.</p>
+      </div>
+
+      <h2>Getting started</h2>
+      <p>You don't need a server to try Drydock: open <strong>Demo</strong> in the list of servers. It uses sample data, and nothing you do there affects a real server.</p>
+      <p>To add your own, tap <strong>+</strong> in the list of servers and choose its type:</p>
+      <ul>
+        <li><strong>Portainer:</strong> sign in with an API key, or a username and password. You can create a key in Portainer under your account settings.</li>
+        <li><strong>Dockhand:</strong> sign in with a username and password.</li>
+        <li><strong>Docker:</strong> connects straight to the Docker Engine API, without a sign-in. Anyone who can reach that address controls the server, so never open it to the internet.</li>
+      </ul>
+
+      <h2>Drydock can't reach my server</h2>
+      <ul>
+        <li>Check the address, including <code>http://</code> or <code>https://</code> and the port, such as <code>https://192.168.1.20:9443</code>.</li>
+        <li>If the server is on your home network, connect to that network or its VPN. On iPhone and iPad, also allow Drydock under Settings, Privacy &amp; Security, Local Network.</li>
+        <li>If the server has a self-signed certificate, edit it in Drydock and allow insecure connections. Only do this for a server and network you trust.</li>
+      </ul>
+
+      <h2>I can't add a stack</h2>
+      <ul>
+        <li>Portainer needs to be version 2.19 or later. Docker on its own has no stacks, so the <strong>+</strong> isn't shown there.</li>
+        <li>For a private Git repository, Portainer needs a username and an access token that can read it. Dockhand uses a Git login you've already saved in Dockhand.</li>
+        <li>The first deployment can take several minutes while images download or build. You can close the form, and the server keeps going.</li>
+      </ul>
+
+      <h2>"Rebuild &amp; Re-pull Images" fails</h2>
+      <p>If a stack builds its own image, there's nothing to download. Choose <strong>Rebuild</strong> instead.</p>
+
+      <h2>My servers don't show up on my other device</h2>
+      <p>Turn on <strong>iCloud Sync</strong> in Drydock's settings on both devices. Both also need the same Apple Account, with Passwords &amp; Keychain turned on in iCloud settings.</p>
+
+      <h2>Privacy</h2>
+      <p>Drydock has no account, no analytics, and no server of its own. See the <a href="privacy.html">Privacy Policy</a>.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Drydock. Not affiliated with or endorsed by Portainer.io or Dockhand.</div>
+    <div class="foot-links">
+      <a href="https://github.com/edgarclerigo/drydocker">GitHub</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
