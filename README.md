@@ -8,18 +8,14 @@ Drydock is a native iPhone, iPad, and Mac app for managing Docker environments t
 
 🔗 **[drydock.app landing page →](https://edgarclerigo.github.io/drydocker/)**
 
-<p>
-  <img src="assets/screenshot-dashboard.png" width="180" alt="Drydock dashboard: see your whole environment at a glance">
-  <img src="assets/screenshot-providers.png" width="180" alt="Drydock providers list: manage as many servers as you run">
-  <img src="assets/screenshot-container.png" width="180" alt="Drydock container detail: full control — start, stop, restart, pause, and kill">
-  <img src="assets/screenshot-stack.png" width="180" alt="Drydock stack detail: redeploy from Git in one tap">
-</p>
-
 ## What it does
 
 - **Add as many servers as you run** — home lab, staging, production — each with its own credentials, stored in the Keychain and used only with the server you told it about. Optional iCloud Sync shares them between your own devices.
 - **See the whole environment at once** — a dashboard per environment: stack count, container health, image count and disk usage, volumes, and networks.
-- **Full container control** — start, stop, restart, pause, and kill, with live health and status, right where you're looking at the container.
+- **Full container control** — start, stop, restart, pause, or recreate, right where you're looking at the container.
+- **Live numbers and logs** — CPU and memory as they change, and the container's logs.
+- **Locked with Face ID** — Face ID, Touch ID, or your passcode is needed to open a server.
+- **Try it without a server** — a built-in demo with sample data.
 - **Stacks, from Git or a compose file** — add one from a Git repository or by pasting a compose file, then rebuild or delete it.
 - **Find anything, fast** — search across stacks, containers, and images from the dashboard or within any list.
 - **Built native, not bolted on** — 100% SwiftUI, an adaptive layout that's genuinely useful on iPad and Mac, and 16 languages.
