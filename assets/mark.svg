@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Drydock app icon master, 1024×1024. Provide this square as-is to Xcode's
+  Estiva app icon master, 1024×1024. Provide this square as-is to Xcode's
   single-size App Icon slot (Assets.xcassets → AppIcon → 1024pt "App Store")
   — do NOT pre-round the corners; iOS/App Store Connect apply the rounded-
   square mask automatically at every size. Xcode then generates the rest of
@@ -15,9 +15,9 @@
   catalog.
 
   Geometry/colors match design/README notes from the Claude Design handoff
-  ("Drydock Identity") exactly: solid #2340A6 background, centered mark at
-  53% of the icon's edge length, three skewed bars per the DrydockMark spec
-  (see Common/Views/Components/DrydockMark.swift for the SwiftUI version
+  ("Estiva Identity") exactly: solid #2340A6 background, centered mark at
+  53% of the icon's edge length, three skewed bars per the EstivaMark spec
+  (see Common/Views/Components/EstivaMark.swift for the SwiftUI version
   used on the in-app splash screen — same geometry, this is its raster
   counterpart for the one place SwiftUI can't reach: the actual home-screen
   icon file).

@@ -1,12 +1,12 @@
-# Drydock
+# Estiva
 
 **Your containers, ship-shape.**
 
-Drydock is a native iPhone, iPad, and Mac app for managing Docker environments through [Portainer](https://www.portainer.io/), [Dockhand](https://github.com/Finsys/dockhand), or Docker directly — no web view, no backend, no account.
+Estiva is a native iPhone, iPad, and Mac app for managing Docker environments through [Portainer](https://www.portainer.io/), [Dockhand](https://github.com/Finsys/dockhand), or Docker directly — no web view, no backend, no account.
 
 [![Join the TestFlight Beta](https://img.shields.io/badge/TestFlight-Join%20the%20Beta-0D96F6?style=for-the-badge&logo=apple&logoColor=white)](https://testflight.apple.com/join/KYA8vNBW)
 
-🔗 **[drydock.app landing page →](https://edgarclerigo.github.io/drydocker/)**
+🔗 **[Website →](https://edgarclerigo.github.io/estiva/)**
 
 ## What it does
 
@@ -26,7 +26,7 @@ One app, whatever you run — mix Portainer, Dockhand, and plain Docker in the s
 
 ## Privacy
 
-Drydock doesn't have a server of its own. Credentials live in the iOS/macOS Keychain on your device and, only if you turn on iCloud Sync, in your own iCloud Keychain. There's no analytics, no crash reporting service, and no third-party SDKs. It talks directly to the server you point it at, nothing in between. Full details: [Privacy Policy](https://edgarclerigo.github.io/drydocker/privacy.html).
+Estiva doesn't have a server of its own. Credentials live in the iOS/macOS Keychain on your device and, only if you turn on iCloud Sync, in your own iCloud Keychain. There's no analytics, no crash reporting service, and no third-party SDKs. It talks directly to the server you point it at, nothing in between. Full details: [Privacy Policy](https://edgarclerigo.github.io/estiva/privacy.html).
 
 ## Status
 
@@ -34,12 +34,12 @@ Open beta on [TestFlight](https://testflight.apple.com/join/KYA8vNBW) — no wai
 
 ## Help
 
-See the [support page](https://edgarclerigo.github.io/drydocker/support.html).
+See the [support page](https://edgarclerigo.github.io/estiva/support.html).
 
 ## About this repo
 
-This repository hosts Drydock's public landing page (via GitHub Pages) and serves as the place to leave feedback. The app's source lives in a private repository, so **please use [Issues](https://github.com/edgarclerigo/drydocker/issues)** here for bug reports and feature requests rather than opening a PR.
+This repository hosts Estiva's public landing page (via GitHub Pages) and serves as the place to leave feedback. The app's source lives in a private repository, so **please use [Issues](https://github.com/edgarclerigo/estiva/issues)** here for bug reports and feature requests rather than opening a PR.
 
 ---
 
-© 2026 Drydock. Not affiliated with or endorsed by Portainer.io or Dockhand.
+© 2026 Estiva. Not affiliated with or endorsed by Portainer.io or Dockhand.

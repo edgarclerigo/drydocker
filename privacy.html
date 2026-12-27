@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy — Drydock</title>
-<meta name="description" content="Drydock's privacy policy: no backend, no account, no analytics. Credentials stay in your Keychain and Drydock talks directly to the Portainer or Dockhand server you configure.">
+<title>Privacy Policy — Estiva</title>
+<meta name="description" content="Estiva's privacy policy: no backend, no account, no analytics. Credentials stay in your Keychain and Estiva talks directly to the Portainer or Dockhand server you configure.">
 <link rel="icon" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
 <style>
@@ -157,9 +157,9 @@
     <nav>
       <a class="brand" href="index.html">
         <img src="assets/favicon.png" alt="">
-        Drydock
+        Estiva
       </a>
-      <a class="btn btn-primary" href="index.html">← Back to Drydock</a>
+      <a class="btn btn-primary" href="index.html">← Back to Estiva</a>
     </nav>
   </div>
 </header>
@@ -171,28 +171,28 @@
       <h1>Privacy Policy</h1>
       <p class="updated">Last updated December 27, 2026</p>
 
-      <p>Drydock is a native iPhone, iPad, and Mac app for managing Docker environments through Portainer, Dockhand, or Docker directly. Where this policy says "Portainer or Dockhand server", the same goes for a Docker server you connect to directly. This policy explains what Drydock does — and, more importantly, what it doesn't do — with your data.</p>
+      <p>Estiva is a native iPhone, iPad, and Mac app for managing Docker environments through Portainer, Dockhand, or Docker directly. Where this policy says "Portainer or Dockhand server", the same goes for a Docker server you connect to directly. This policy explains what Estiva does — and, more importantly, what it doesn't do — with your data.</p>
 
       <div class="callout">
-        <p><strong>The short version:</strong> Drydock has no backend server. It doesn't ask you to create an account. It doesn't collect analytics, and there's no crash-reporting or advertising SDK anywhere in the app. Your server credentials stay in your device's Keychain (or, if you turn on iCloud Sync, in your own iCloud Keychain), and the app talks directly to the Portainer or Dockhand server you point it at — nothing passes through us, because there is no "us" in the middle.</p>
+        <p><strong>The short version:</strong> Estiva has no backend server. It doesn't ask you to create an account. It doesn't collect analytics, and there's no crash-reporting or advertising SDK anywhere in the app. Your server credentials stay in your device's Keychain (or, if you turn on iCloud Sync, in your own iCloud Keychain), and the app talks directly to the Portainer or Dockhand server you point it at — nothing passes through us, because there is no "us" in the middle.</p>
       </div>
 
       <h2>No account, no backend</h2>
-      <p>Drydock doesn't have a server of its own, and it never asks you to sign up or sign in with anything other than the Portainer or Dockhand server you already run. There is no Drydock account, no Drydock-operated sync service, and nothing for the app to "phone home" to. If our developer servers went offline tomorrow, nothing would change — because they don't exist.</p>
+      <p>Estiva doesn't have a server of its own, and it never asks you to sign up or sign in with anything other than the Portainer or Dockhand server you already run. There is no Estiva account, no Estiva-operated sync service, and nothing for the app to "phone home" to. If our developer servers went offline tomorrow, nothing would change — because they don't exist.</p>
 
       <h2>What's stored, and where</h2>
-      <p>Unless you turn on iCloud Sync (below), everything Drydock stores lives only on your device, using Apple's standard on-device storage:</p>
+      <p>Unless you turn on iCloud Sync (below), everything Estiva stores lives only on your device, using Apple's standard on-device storage:</p>
       <ul>
         <li><strong>Server credentials</strong> (API keys, or usernames and passwords) are stored in the iOS/macOS <strong>Keychain</strong> — the same encrypted, system-managed store Apple designs for exactly this purpose. Credentials are never written to a file, a log, or anywhere outside the Keychain.</li>
         <li><strong>Provider details</strong> — the name and address of each Portainer or Dockhand server you've added — are stored locally on-device using Apple's SwiftData framework.</li>
         <li><strong>A diagnostic log</strong> of what the app did, such as the requests it made to your servers and their answers, to help track down problems. It includes server addresses and names of things like containers, but passwords, keys, compose files and environment variables are removed, and container logs are left out. It stays on your device, isn't included in backups, and is deleted after about a week.</li>
       </ul>
-      <p><strong>iCloud Sync is optional and off by default.</strong> If you turn it on, the name, address, settings and credentials of each server you've added are also stored in your <strong>iCloud Keychain</strong>, so your other devices with iCloud Sync turned on can use them. Apple encrypts iCloud Keychain end to end; neither Apple nor the developer of Drydock can read it. Turning iCloud Sync off stops that device from syncing, but leaves the copy already in iCloud Keychain for your other devices. To remove a server from there, delete it in Drydock while iCloud Sync is on. Only a record that the server was deleted, without its name, address or credentials, is kept so your other devices remove it too.</p>
-      <p>When you add a stack, the compose file, variables and any Git username and password you enter are sent to your server, which keeps them to run the stack. Drydock doesn't store them.</p>
-      <p>Deleting a provider from Drydock removes its stored credentials from the Keychain and its details from local storage. Deleting the app removes its local database entries; per iOS's standard Keychain behavior, Keychain items can persist until explicitly removed or the device is erased — this is a platform-level default, not something Drydock configures differently.</p>
+      <p><strong>iCloud Sync is optional and off by default.</strong> If you turn it on, the name, address, settings and credentials of each server you've added are also stored in your <strong>iCloud Keychain</strong>, so your other devices with iCloud Sync turned on can use them. Apple encrypts iCloud Keychain end to end; neither Apple nor the developer of Estiva can read it. Turning iCloud Sync off stops that device from syncing, but leaves the copy already in iCloud Keychain for your other devices. To remove a server from there, delete it in Estiva while iCloud Sync is on. Only a record that the server was deleted, without its name, address or credentials, is kept so your other devices remove it too.</p>
+      <p>When you add a stack, the compose file, variables and any Git username and password you enter are sent to your server, which keeps them to run the stack. Estiva doesn't store them.</p>
+      <p>Deleting a provider from Estiva removes its stored credentials from the Keychain and its details from local storage. Deleting the app removes its local database entries; per iOS's standard Keychain behavior, Keychain items can persist until explicitly removed or the device is erased — this is a platform-level default, not something Estiva configures differently.</p>
 
       <h2>Network connections</h2>
-      <p>Drydock connects directly, over the network, to the Portainer or Dockhand server address you provide when you add a provider. That connection is between your device and your server — Drydock does not route it through any intermediary, proxy, or Drydock-operated service. The app requests only the network access necessary to reach the server(s) you've configured, including local-network access when a server you've added is on your local network (e.g. a home lab).</p>
+      <p>Estiva connects directly, over the network, to the Portainer or Dockhand server address you provide when you add a provider. That connection is between your device and your server — Estiva does not route it through any intermediary, proxy, or Estiva-operated service. The app requests only the network access necessary to reach the server(s) you've configured, including local-network access when a server you've added is on your local network (e.g. a home lab).</p>
 
       <h2>What we don't collect</h2>
       <ul>
@@ -200,24 +200,24 @@
         <li>No crash-reporting service</li>
         <li>No advertising identifiers or ad SDKs</li>
         <li>No third-party SDKs of any kind</li>
-        <li>No name, email address, or other personal information — Drydock never asks for any</li>
+        <li>No name, email address, or other personal information — Estiva never asks for any</li>
         <li>No location, contacts, photos, or other device data unrelated to its purpose</li>
       </ul>
 
       <h2>Your Portainer or Dockhand server</h2>
-      <p>Drydock is a client for infrastructure you already run and control. Once connected, the app can display and act on whatever your Portainer or Dockhand server exposes — container names, images, logs metadata, stack configuration, and so on. That data belongs to your server and is governed by however you've configured and secured it; Drydock simply displays it on your device and doesn't copy it anywhere else. Portainer and Dockhand are independent projects with their own privacy and data-handling practices, which this policy doesn't cover.</p>
+      <p>Estiva is a client for infrastructure you already run and control. Once connected, the app can display and act on whatever your Portainer or Dockhand server exposes — container names, images, logs metadata, stack configuration, and so on. That data belongs to your server and is governed by however you've configured and secured it; Estiva simply displays it on your device and doesn't copy it anywhere else. Portainer and Dockhand are independent projects with their own privacy and data-handling practices, which this policy doesn't cover.</p>
 
       <h2>Children's privacy</h2>
-      <p>Drydock is a systems-administration tool and isn't directed at children. It doesn't knowingly collect information from anyone, of any age — there's simply no collection mechanism in the app.</p>
+      <p>Estiva is a systems-administration tool and isn't directed at children. It doesn't knowingly collect information from anyone, of any age — there's simply no collection mechanism in the app.</p>
 
       <h2>Changes to this policy</h2>
-      <p>If this policy changes, the update will be posted on this page with a revised "last updated" date. Given Drydock's architecture — no backend, no account, no collection — we don't expect that to happen often.</p>
+      <p>If this policy changes, the update will be posted on this page with a revised "last updated" date. Given Estiva's architecture — no backend, no account, no collection — we don't expect that to happen often.</p>
 
       <h2>Contact</h2>
-      <p>Questions about this policy, or about Drydock generally, are welcome via <a href="https://github.com/edgarclerigo/drydocker/issues">GitHub Issues</a>.</p>
+      <p>Questions about this policy, or about Estiva generally, are welcome via <a href="https://github.com/edgarclerigo/estiva/issues">GitHub Issues</a>.</p>
 
       <div class="callout">
-        <p>This page was drafted with AI assistance based on how Drydock is actually built. It isn't a substitute for legal advice, and it doesn't override anything the app's owner says directly. For anything that needs a definitive answer — or any clarification on this policy — please reach out via <a href="https://github.com/edgarclerigo/drydocker/issues">GitHub Issues</a> above; the owner has the final word, not this page.</p>
+        <p>This page was drafted with AI assistance based on how Estiva is actually built. It isn't a substitute for legal advice, and it doesn't override anything the app's owner says directly. For anything that needs a definitive answer — or any clarification on this policy — please reach out via <a href="https://github.com/edgarclerigo/estiva/issues">GitHub Issues</a> above; the owner has the final word, not this page.</p>
       </div>
     </div>
   </div>
@@ -225,9 +225,9 @@
 
 <footer>
   <div class="wrap">
-    <div>© 2026 Drydock. Not affiliated with or endorsed by Portainer.io or Dockhand.</div>
+    <div>© 2026 Estiva. Not affiliated with or endorsed by Portainer.io or Dockhand.</div>
     <div class="foot-links">
-      <a href="https://github.com/edgarclerigo/drydocker">GitHub</a>
+      <a href="https://github.com/edgarclerigo/estiva">GitHub</a>
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy Policy</a>
     </div>
