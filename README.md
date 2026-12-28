@@ -2,7 +2,7 @@
 
 **Your containers, ship-shape.**
 
-Estiva is a native iPhone, iPad, and Mac app for managing Docker environments through [Portainer](https://www.portainer.io/), [Dockhand](https://github.com/Finsys/dockhand), or Docker directly — no web view, no backend, no account.
+Estiva is a native iPhone and iPad app for managing Docker environments through [Portainer](https://www.portainer.io/), [Dockhand](https://github.com/Finsys/dockhand), or Docker directly — no web view, no backend, no account.
 
 [![Join the TestFlight Beta](https://img.shields.io/badge/TestFlight-Join%20the%20Beta-0D96F6?style=for-the-badge&logo=apple&logoColor=white)](https://testflight.apple.com/join/KYA8vNBW)
 
@@ -18,7 +18,7 @@ Estiva is a native iPhone, iPad, and Mac app for managing Docker environments th
 - **Try it without a server** — a built-in demo with sample data.
 - **Stacks, from Git or a compose file** — add one from a Git repository or by pasting a compose file, then rebuild or delete it.
 - **Find anything, fast** — search across stacks, containers, and images from the dashboard or within any list.
-- **Built native, not bolted on** — 100% SwiftUI, an adaptive layout that's genuinely useful on iPad and Mac, and 16 languages.
+- **Built native, not bolted on** — 100% SwiftUI, an adaptive layout that's genuinely useful on iPad, and 16 languages.
 
 ## Providers
 
@@ -26,7 +26,7 @@ One app, whatever you run — mix Portainer, Dockhand, and plain Docker in the s
 
 ## Privacy
 
-Estiva doesn't have a server of its own. Credentials live in the iOS/macOS Keychain on your device and, only if you turn on iCloud Sync, in your own iCloud Keychain. There's no analytics, no crash reporting service, and no third-party SDKs. It talks directly to the server you point it at, nothing in between. Full details: [Privacy Policy](https://edgarclerigo.github.io/estiva/privacy.html).
+Estiva doesn't have a server of its own. Credentials live in the iOS Keychain on your device and, only if you turn on iCloud Sync, in your own iCloud Keychain. There's no analytics, no crash reporting service, and no third-party SDKs. It talks directly to the server you point it at, nothing in between. Full details: [Privacy Policy](https://edgarclerigo.github.io/estiva/privacy.html).
 
 ## Status
 
