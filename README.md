@@ -8,6 +8,29 @@ Estiva is a native iPhone and iPad app for managing Docker environments through 
 
 🔗 **[Website →](https://edgarclerigo.github.io/estiva/)**
 
+## Screenshots
+
+<table>
+  <tr>
+    <td><img src="assets/screenshots/iphone-dashboard.webp" width="200" alt="Estiva on iPhone: the Production overview, with one unhealthy and one stopped container at the top"></td>
+    <td><img src="assets/screenshots/iphone-container.webp" width="200" alt="Estiva on iPhone: a container with a failing health check, Restart and Stop buttons, CPU and memory charts, and logs"></td>
+    <td><img src="assets/screenshots/iphone-stack.webp" width="200" alt="Estiva on iPhone: a stack and its containers"></td>
+    <td><img src="assets/screenshots/iphone-newstack.webp" width="200" alt="Estiva on iPhone: the New Stack form"></td>
+  </tr>
+  <tr>
+    <td align="center">See what needs attention</td>
+    <td align="center">Health, CPU, memory and logs</td>
+    <td align="center">Every stack, under control</td>
+    <td align="center">Deploy from Git or a compose file</td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="assets/screenshots/ipad-container.png" width="560" alt="Estiva on iPad: the server list beside a container’s details">
+</p>
+
+These are from the built-in demo, so you can try the same screens without a server.
+
 ## What it does
 
 - **Add as many servers as you run** — home lab, staging, production — each with its own credentials, stored in the Keychain and used only with the server you told it about. Optional iCloud Sync shares them between your own devices.

@@ -259,6 +259,14 @@
   }
   .provider-card .swatch { width: 12px; height: 12px; border-radius: 50%; }
 
+  /* ---------- Screenshots ---------- */
+  .phones { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  .shot { margin: 0; }
+  .shot img { width: 100%; height: auto; border: 6px solid #0b0d14; border-radius: 32px; background: var(--bg-soft); }
+  .shot figcaption { margin-top: 14px; text-align: center; font-size: 15px; font-weight: 600; color: var(--ink-soft); }
+  .shot.tablet { max-width: 620px; margin: 56px auto 0; }
+  .shot.tablet img { border-width: 10px; }
+
   /* ---------- Closing CTA ---------- */
   .cta-final { text-align: center; }
   .cta-final h2 { margin: 0 0 12px; }
@@ -285,6 +293,8 @@
   @media (max-width: 760px) {
     nav .links { display: none; }
     .features { grid-template-columns: 1fr; }
+    .phones { display: flex; gap: 16px; margin: 0 -24px; padding: 0 24px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 24px; }
+    .phones .shot { flex: 0 0 min(66vw, 260px); scroll-snap-align: start; }
     .privacy-points { grid-template-columns: 1fr; }
     .privacy { margin: 0 12px; padding: 48px 24px; }
     section { padding: 60px 0; }
@@ -301,6 +311,7 @@
         Estiva
       </a>
       <div class="links">
+        <a href="#screenshots">Screenshots</a>
         <a href="#features">Features</a>
         <a href="#privacy">Privacy</a>
         <a href="#providers">Providers</a>
@@ -328,6 +339,38 @@
       <a class="btn btn-ghost btn-lg" href="#features">See what it does</a>
     </div>
     <p class="status-note"><span class="dot"></span>Open beta on TestFlight — no waitlist</p>
+  </div>
+</section>
+
+<section id="screenshots">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Screenshots</div>
+      <h2>See it in action</h2>
+      <p>These are from the built-in demo, so you can try the same screens without a server.</p>
+    </div>
+    <div class="phones" tabindex="0" role="group" aria-label="iPhone screenshots">
+      <figure class="shot">
+        <img src="assets/screenshots/iphone-dashboard.webp" width="921" height="2000" alt="Estiva on iPhone: the Production overview, with one unhealthy and one stopped container at the top">
+        <figcaption>See what needs attention</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="assets/screenshots/iphone-container.webp" width="921" height="2000" alt="Estiva on iPhone: a container with a failing health check, Restart and Stop buttons, CPU and memory charts, and logs">
+        <figcaption>Health, CPU, memory and logs</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="assets/screenshots/iphone-stack.webp" width="921" height="2000" alt="Estiva on iPhone: a stack and its containers">
+        <figcaption>Every stack, under control</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="assets/screenshots/iphone-newstack.webp" width="921" height="2000" alt="Estiva on iPhone: the New Stack form">
+        <figcaption>Deploy from Git or a compose file</figcaption>
+      </figure>
+    </div>
+    <figure class="shot tablet">
+      <img src="assets/screenshots/ipad-container.png" width="1500" height="2000" loading="lazy" alt="Estiva on iPad: the server list beside a container’s details">
+      <figcaption>On iPad, your servers stay beside what you’re working on</figcaption>
+    </figure>
   </div>
 </section>
 
