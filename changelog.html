@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's New — Estiva</title>
+<meta name="description" content="What's new in Estiva: the latest version, what it can do, and what works with Portainer, Dockhand and Docker.">
+<link rel="canonical" href="https://edgarclerigo.github.io/estiva/changelog.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Estiva">
+<meta property="og:url" content="https://edgarclerigo.github.io/estiva/changelog.html">
+<meta property="og:title" content="What's New — Estiva">
+<meta property="og:description" content="What's new in Estiva: the latest version, what it can do, and what works with Portainer, Dockhand and Docker.">
+<meta property="og:image" content="https://edgarclerigo.github.io/estiva/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Estiva: your Docker servers on iPhone and iPad">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<style>
+  :root {
+    --primary: #2340a6;
+    --primary-dark: #17296f;
+    --ink: #15151c;
+    --ink-soft: #4a4a55;
+    --ink-faint: #8a8a96;
+    --bg: #ffffff;
+    --bg-soft: #f2f2f7;
+    --line: #e5e5ea;
+    --success: #1f9d55;
+    --radius: 16px;
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: var(--font);
+    color: var(--ink);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: var(--primary); }
+
+  .wrap {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  header.site {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.86);
+    backdrop-filter: blur(14px) saturate(180%);
+    -webkit-backdrop-filter: blur(14px) saturate(180%);
+    border-bottom: 1px solid var(--line);
+  }
+  nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; text-decoration: none; color: var(--ink); }
+  .brand img { width: 28px; height: 28px; border-radius: 7px; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .btn-primary { background: var(--primary); color: #fff; }
+  .btn-primary:hover { background: var(--primary-dark); }
+
+  main { padding: 64px 0 96px; }
+  .doc { max-width: 720px; margin: 0 auto; }
+
+  .doc .eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--primary);
+    margin-bottom: 12px;
+  }
+  .doc h1 {
+    font-size: clamp(32px, 5vw, 44px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin: 0 0 12px;
+  }
+  .doc .updated {
+    font-size: 14px;
+    color: var(--ink-faint);
+    margin: 0 0 44px;
+  }
+  .doc p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--ink-soft);
+    margin: 0 0 20px;
+  }
+  .doc h2 {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    margin: 48px 0 16px;
+  }
+  .doc ul {
+    margin: 0 0 20px;
+    padding-left: 22px;
+  }
+  .doc li {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--ink-soft);
+    margin-bottom: 8px;
+  }
+  .doc strong { color: var(--ink); }
+  .doc a { text-decoration: underline; text-underline-offset: 2px; }
+
+  .callout {
+    background: var(--bg-soft);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    margin: 32px 0;
+  }
+  .callout p { margin: 0; color: var(--ink); font-size: 15px; }
+  .callout p + p { margin-top: 10px; }
+
+  .table-scroll { overflow-x: auto; margin: 0 0 20px; }
+  .doc table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .doc th, .doc td { padding: 12px 10px; border-bottom: 1px solid var(--line); text-align: center; color: var(--ink-soft); }
+  .doc thead th { color: var(--ink); font-weight: 700; }
+  .doc th:first-child, .doc td:first-child { text-align: left; padding-left: 0; }
+  .doc tbody th { font-weight: 500; }
+  .doc td.yes { color: var(--success); font-weight: 600; }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 40px 0;
+  }
+  footer .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 14px;
+    color: var(--ink-faint);
+  }
+  footer a { text-decoration: none; color: var(--ink-soft); font-weight: 600; }
+  footer a:hover { color: var(--ink); }
+  footer .foot-links { display: flex; gap: 22px; }
+
+  @media (max-width: 760px) {
+    main { padding: 44px 0 72px; }
+    .doc h2 { margin: 40px 0 14px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="index.html">
+        <img src="assets/favicon.png" alt="">
+        Estiva
+      </a>
+      <a class="btn btn-primary" href="index.html">← Back to Estiva</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="doc">
+      <div class="eyebrow">What's new</div>
+      <h1>Version 1.0.0</h1>
+      <p class="updated">December 2026 · For iPhone and iPad · In beta on TestFlight</p>
+
+      <div class="callout">
+        <p><strong>The first version of Estiva.</strong> See what needs attention on your Docker servers, and fix it from your iPhone or iPad. <a href="https://testflight.apple.com/join/KYA8vNBW">Join the TestFlight beta</a> to try it.</p>
+      </div>
+
+      <h2>New in the latest beta</h2>
+      <ul>
+        <li><strong>Edit environment variables:</strong> see, add, change and remove a stack's variables after you've created it.</li>
+        <li><strong>No more retyping passwords:</strong> editing a server or a stack's Git settings keeps the saved sign-in.</li>
+        <li><strong>Clearer errors:</strong> when a server or proxy refuses something, Estiva says so in plain words.</li>
+        <li><strong>Safer forms:</strong> swiping down no longer closes a form you've started filling in.</li>
+        <li><strong>Version in Settings:</strong> the version and build number are at the bottom, handy when you report a problem.</li>
+      </ul>
+
+      <h2>Everything in 1.0.0</h2>
+      <ul>
+        <li><strong>Servers:</strong> connect as many as you run, through Portainer, Dockhand, or Docker directly.</li>
+        <li><strong>Overview:</strong> stacks, containers, images, volumes and networks, with problems at the top.</li>
+        <li><strong>Containers:</strong> start, stop, restart, pause or recreate them, and see their health, logs, and live CPU and memory.</li>
+        <li><strong>Stacks:</strong> add one from a Git repository or a compose file, then rebuild or delete it.</li>
+        <li><strong>Images:</strong> see which are in use, and remove the ones you don't need.</li>
+        <li><strong>Search:</strong> find any stack, container or image.</li>
+        <li><strong>Face ID lock:</strong> Face ID, Touch ID or your passcode is needed to open a server.</li>
+        <li><strong>iCloud Sync:</strong> optionally share your servers between your own devices.</li>
+        <li><strong>Demo:</strong> try everything with sample data, without a server.</li>
+        <li><strong>16 languages.</strong></li>
+      </ul>
+
+      <h2>What works with each server</h2>
+      <div class="table-scroll" tabindex="0" role="group" aria-label="Features by server type">
+        <table>
+          <thead>
+            <tr><th scope="col">Feature</th><th scope="col">Portainer</th><th scope="col">Dockhand</th><th scope="col">Docker</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Overview, search and images</th><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+            <tr><th scope="row">Start, stop, restart, pause and recreate</th><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+            <tr><th scope="row">Logs, CPU and memory</th><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+            <tr><th scope="row">Add, rebuild and delete stacks</th><td class="yes">Yes</td><td class="yes">Yes</td><td>No</td></tr>
+            <tr><th scope="row">Edit a stack's environment variables</th><td class="yes">Yes</td><td class="yes">Yes</td><td>No</td></tr>
+            <tr><th scope="row">Change a stack's Git settings</th><td class="yes">Yes</td><td>No</td><td>No</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Adding stacks needs Portainer 2.19 or later. Docker on its own has no stacks.</p>
+
+      <h2>Tell us what's missing</h2>
+      <p>Found a problem or have an idea? <a href="https://github.com/edgarclerigo/estiva/issues/new">Open an issue on GitHub</a>. Issues are public, so leave out passwords, keys, and server addresses.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Estiva. Not affiliated with or endorsed by Portainer.io or Dockhand.</div>
+    <div class="foot-links">
+      <a href="https://github.com/edgarclerigo/estiva">GitHub</a>
+      <a href="changelog.html">What's New</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

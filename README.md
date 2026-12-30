@@ -53,7 +53,7 @@ Estiva doesn't have a server of its own. Credentials live in the iOS Keychain on
 
 ## Status
 
-Open beta on [TestFlight](https://testflight.apple.com/join/KYA8vNBW) — no waitlist. Public App Store release coming soon.
+Open beta on [TestFlight](https://testflight.apple.com/join/KYA8vNBW) — no waitlist. Public App Store release coming soon. See [what's new](https://edgarclerigo.github.io/estiva/changelog.html).
 
 ## Help
 

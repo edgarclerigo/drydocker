@@ -88,7 +88,7 @@
   .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; text-decoration: none; }
   .brand img { width: 28px; height: 28px; border-radius: 7px; }
   nav .links { display: flex; align-items: center; gap: 28px; font-size: 15px; font-weight: 500; }
-  nav .links a { text-decoration: none; color: var(--ink-soft); }
+  nav .links a { text-decoration: none; color: var(--ink-soft); white-space: nowrap; }
   nav .links a:hover { color: var(--ink); }
   .btn {
     display: inline-flex;
@@ -290,6 +290,9 @@
   footer a:hover { color: var(--ink); }
   footer .foot-links { display: flex; gap: 22px; }
 
+  @media (max-width: 920px) {
+    nav .links { gap: 12px; font-size: 14px; }
+  }
   @media (max-width: 760px) {
     nav .links { display: none; }
     .features { grid-template-columns: 1fr; }
@@ -315,6 +318,7 @@
         <a href="#features">Features</a>
         <a href="#privacy">Privacy</a>
         <a href="#providers">Providers</a>
+        <a href="changelog.html">What's New</a>
         <a href="https://github.com/edgarclerigo/estiva/issues">Feedback</a>
       </div>
       <a class="btn btn-testflight" href="https://testflight.apple.com/join/KYA8vNBW">
@@ -488,6 +492,7 @@
     <div>© 2026 Estiva. Not affiliated with or endorsed by Portainer.io or Dockhand.</div>
     <div class="foot-links">
       <a href="https://github.com/edgarclerigo/estiva">GitHub</a>
+      <a href="changelog.html">What's New</a>
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy Policy</a>
     </div>
